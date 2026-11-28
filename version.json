@@ -1,0 +1,56 @@
+{
+  "name": "StockPulse",
+  "version": "4.2",
+  "build": "2026-11-28",
+  "entry": "index.html",
+  "navigation": {
+    "start": "./index.html",
+    "scope": "./"
+  },
+  "deployment": {
+    "static": true,
+    "requiredFiles": [
+      "index.html",
+      "manifest.json",
+      "sw.js",
+      "version.json",
+      "icon-192.png",
+      "icon-512.png"
+    ]
+  },
+  "pwa": {
+    "serviceWorker": "sw.js",
+    "offline": "Los recursos de la interfaz quedan en caché; los datos y la sincronización requieren conexión."
+  },
+  "roles": {
+    "habilitarSegundoConteo": [
+      "ADMIN",
+      "SUPERVISOR"
+    ],
+    "ejecutarSegundoConteo": [
+      "ADMIN",
+      "SUPERVISOR",
+      "OPERARIO"
+    ],
+    "eliminarInventarios": [
+      "ADMIN",
+      "SUPERVISOR"
+    ],
+    "corregirCantidades": [
+      "ADMIN",
+      "SUPERVISOR"
+    ]
+  },
+  "changes": [
+    "Validación y corrección de errores en funciones críticas",
+    "Habilitación del 2do conteo restringida a administrador y supervisor",
+    "Ejecución del 2do conteo habilitada para todos los usuarios con permiso de conteo",
+    "Al habilitar el 2do conteo se advierte y los artículos sin contar se pasan a cantidad 0",
+    "Eliminación de inventarios y corrección de cantidades para administrador y supervisor",
+    "Filtros de trazabilidad y auditoría que se ejecutan al pulsar Aplicar filtros",
+    "Auditoría específica de primer conteo, segundo conteo y correcciones por usuario",
+    "Botón de visibilidad de stock teórico ubicado después de la descripción del detalle",
+    "Impresión de etiquetas de auditoría por producto para impresora móvil",
+    "Bloques PWA: manifest, service worker, iconos y version.json"
+  ]
+}
