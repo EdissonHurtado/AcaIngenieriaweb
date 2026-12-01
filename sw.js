@@ -34,17 +34,15 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-function swr(request, cache, key) {
+function swr(event, request, cache, key) {
   return cache.match(key || request).then((hit) => {
     const network = fetch(request)
       .then((response) => {
-        if (response && (response.ok || response.type === 'opaque')) {
-          cache.put(key || request, response.clone());
-        }
+        if (response && response.ok) cache.put(key || request, response.clone());
         return response;
       })
       .catch(() => hit);
-
+    event.waitUntil(network.catch(() => {}));
     return hit || network;
   });
 }
