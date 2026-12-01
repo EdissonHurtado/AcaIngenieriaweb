@@ -1,34 +1,31 @@
 {
-  "id": "./",
-  "name": "stockpulse · Toma Física de Inventarios",
+  "name": "StockPulse · Toma Física de Inventarios",
   "short_name": "StockPulse",
-  "description": "Toma física de inventarios con primer y segundo conteo, auditoría, trazabilidad y notificaciones.",
+  "description": "Plataforma de toma física de inventarios: conteo ciego, segundo conteo, escáner, trazabilidad por SKU, Excel, PDF y Google Sheets.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f1f5f9",
+  "background_color": "#F1F5F9",
   "theme_color": "#0F4C81",
   "lang": "es",
-  "categories": [
-    "business",
-    "productivity"
-  ],
+  "dir": "ltr",
+  "categories": ["business", "productivity"],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-maskable-512.png",
+      "src": "./icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
